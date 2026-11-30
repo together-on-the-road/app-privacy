@@ -116,9 +116,9 @@ it.
 
 Ads are delivered through the **Appodeal** mediation SDK. In this app it serves ads from
 **Google AdMob**, from Appodeal's own demand — the **BidMachine** ad exchange and the
-**Bidon** bidding layer — and from **AppLovin**, **Unity Ads**, **Mintegral** and
-**Pangle**, which Appodeal mediates through its own accounts with them. No other
-advertising network's software is included in the app.
+**Bidon** bidding layer — and from **AppLovin** and **Liftoff** (formerly Vungle), which
+Appodeal mediates through its own accounts with them. No other advertising network's
+software is included in the app.
 To select and measure ads, these SDKs may process:
 
 - your device's advertising identifier (Android Advertising ID), and the **App Set ID**,
@@ -148,16 +148,13 @@ These partners act as independent controllers of that data. See:
 - [BidMachine privacy policy](https://www.bidmachine.com/privacy-policy)
 - [Bidon privacy policy](https://www.bidon.org/privacy-policy)
 - [AppLovin privacy policy](https://legal.applovin.com/privacy/)
-- [Unity Ads — game player and app user privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
-- [Mintegral privacy policy](https://www.mintegral.com/en/privacy)
-- [Pangle end-user privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
+- [Liftoff privacy policy](https://liftoff.ai/privacy-policy/)
 
 **Where this data goes.** These partners process the data above on their own servers,
 some of them outside the European Economic Area — the United States among them — under
 the safeguards their policies describe, such as the European Commission's standard
-contractual clauses. Pangle is operated by the TikTok/ByteDance group: its policy allows
-group entities in other countries, **China** included, limited remote access to this data
-under standard contractual clauses.
+contractual clauses. Liftoff, for example, keeps data in the United States, Singapore,
+Japan and Germany.
 
 **Your choices.** In the European Economic Area, the United Kingdom and Switzerland, the
 app asks for your consent before any personalised advertising, using Google's consent
