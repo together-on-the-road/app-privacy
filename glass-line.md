@@ -9,7 +9,7 @@ description: "How the GlassLine teleprompter app for Android handles your data."
 **Package:** `com.togetherontheroad.telepromter`
 **Platform:** Android
 **Publisher:** Together On The Road
-**Effective date:** 8 September 2026
+**Effective date:** 30 November 2026
 **Contact:** together.on.the.road.team@gmail.com
 
 GlassLine is a teleprompter that scrolls your script by listening to you read it aloud.
@@ -115,8 +115,10 @@ asks whether you would like to watch one; the video plays only if you choose to 
 it.
 
 Ads are delivered through the **Appodeal** mediation SDK. In this app it serves ads from
-**Google AdMob** and from Appodeal's own demand — the **BidMachine** ad exchange and the
-**Bidon** bidding layer. No other advertising network's software is included in the app.
+**Google AdMob**, from Appodeal's own demand — the **BidMachine** ad exchange and the
+**Bidon** bidding layer — and from **AppLovin**, **Unity Ads**, **Mintegral** and
+**Pangle**, which Appodeal mediates through its own accounts with them. No other
+advertising network's software is included in the app.
 To select and measure ads, these SDKs may process:
 
 - your device's advertising identifier (Android Advertising ID), and the **App Set ID**,
@@ -145,6 +147,17 @@ These partners act as independent controllers of that data. See:
 - [Appodeal privacy policy](https://www.appodeal.com/privacy-policy/)
 - [BidMachine privacy policy](https://www.bidmachine.com/privacy-policy)
 - [Bidon privacy policy](https://www.bidon.org/privacy-policy)
+- [AppLovin privacy policy](https://legal.applovin.com/privacy/)
+- [Unity Ads — game player and app user privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+- [Mintegral privacy policy](https://www.mintegral.com/en/privacy)
+- [Pangle end-user privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
+
+**Where this data goes.** These partners process the data above on their own servers,
+some of them outside the European Economic Area — the United States among them — under
+the safeguards their policies describe, such as the European Commission's standard
+contractual clauses. Pangle is operated by the TikTok/ByteDance group: its policy allows
+group entities in other countries, **China** included, limited remote access to this data
+under standard contractual clauses.
 
 **Your choices.** In the European Economic Area, the United Kingdom and Switzerland, the
 app asks for your consent before any personalised advertising, using Google's consent
@@ -231,6 +244,8 @@ ones that mean anything for your privacy.
 | `com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE` | Merged in by Firebase Analytics. Lets Google tell us which Play Store link an install came from, and when it was clicked. |
 | `ACCESS_WIFI_STATE` | Merged in by the ad consent library, as a network-quality signal on ad and consent requests. |
 | `com.amazon.privacypass.ATTEST` | Merged in by the ad measurement library that ships with BidMachine. It is used for advert-verification attestation on Amazon devices and does nothing on other phones. |
+| `VIBRATE` | Merged in by the AppLovin SDK, which may use vibration in an interactive ad. It reads nothing. |
+| `com.android.vending.CHECK_LICENSE` | Merged in by the AppLovin SDK. Lets it ask Google Play whether the app install is licensed, as a check against fraudulent installs. It reads nothing about you. |
 
 The app also contains a component from the Appodeal SDK that is told by Android when a
 new app is installed on your device, so that an install resulting from an ad can be
