@@ -9,7 +9,7 @@ description: "How the GlassLine teleprompter app for Android handles your data."
 **Package:** `com.togetherontheroad.telepromter`
 **Platform:** Android
 **Publisher:** Together On The Road
-**Effective date:** 30 November 2026
+**Effective date:** 5 December 2026
 **Contact:** together.on.the.road.team@gmail.com
 
 GlassLine is a teleprompter that scrolls your script by listening to you read it aloud.
@@ -203,6 +203,9 @@ GlassLine uses **Google Firebase** for:
 Firebase processes this data on Google's infrastructure under the
 [Google Privacy Policy](https://policies.google.com/privacy) and the
 [Firebase privacy documentation](https://firebase.google.com/support/privacy).
+
+We may export these analytics events to our own Google Cloud (BigQuery) project to
+analyse them; the same events, no additional data.
 
 If Firebase is unreachable, or the device has no network at all, GlassLine continues
 to work normally.
