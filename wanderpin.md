@@ -9,7 +9,7 @@ description: "How the Wanderpin travel log for iPhone and Android handles your d
 **Bundle ID / package:** `com.togetherontheroadteam.wanderpin`
 **Platforms:** iOS, Android
 **Publisher:** Together On The Road
-**Effective date:** 16 December 2026
+**Effective date:** 25 December 2026
 **Contact:** together.on.the.road.team@gmail.com
 
 Wanderpin is a personal travel log: you mark the countries and cities you have been
@@ -25,7 +25,8 @@ This policy explains what the app does with data, and what it does not.
   a hidden app folder. It does not come to us.
 - Photos stay in your phone's photo library. Wanderpin keeps only a reference to each
   photo you link, plus its date and place, so it can show it in your trip. It never
-  copies or uploads your photos.
+  copies or uploads your photos. "Find trips in photos" and the Google Maps Timeline
+  import work on your phone; nothing they read is sent anywhere.
 - The app shows ads from Google AdMob, which uses an advertising identifier. You can
   remove the ads with a one-time purchase.
 - There is no analytics and no crash reporting in Wanderpin.
@@ -35,7 +36,9 @@ This policy explains what the app does with data, and what it does not.
 Countries, cities, people you add (for example family members you travel with),
 trips, stops, notes and the dates you enter are stored in a database inside the app on
 your phone. We have no copy of them. Deleting the app deletes them, and Settings →
-Data → "Erase all data on this phone" deletes them without uninstalling.
+"Erase all data on this phone" deletes them without uninstalling. On Android,
+Wanderpin opts out of Android's own automatic app backup and device-to-device
+transfer, so the log leaves the phone only through the backup described below.
 
 ## Backup
 
@@ -70,6 +73,20 @@ stop a photo belongs to. It stores only the identifier, date and location in its
 database, never the image. The images never leave your phone through Wanderpin. A
 backup contains the references, not the photos.
 
+"Find trips in photos" (in the Trips menu) runs only when you start it. It goes through
+your whole photo library on your phone and reads each photo's identifier, date and
+stored location, and nothing else, to suggest trips you have not logged yet. The
+suggestions you tick are saved as trips with references to their photos; the rest is
+discarded. On Android the app asks for access to photo locations for this, because
+Android removes them otherwise.
+
+## Google Maps Timeline import
+
+"Import Google Maps Timeline" reads a Timeline export file that you pick yourself. The
+file is read on your phone to suggest trips by country, city and day; Wanderpin does
+not connect to your Google account for this and does not upload the file. Only the
+trips you tick are saved.
+
 ## Advertising
 
 Wanderpin shows a banner and, at most a few times a day, a full-screen video ad, both
@@ -78,6 +95,8 @@ from Google AdMob. Before any ad is requested:
 - in the EEA, the UK and Switzerland (and where else the law requires it), Google's
   consent form asks whether you agree to personalised ads; you can change your choice
   at any time in Settings → Privacy options;
+- in US states whose privacy laws give you this right, you can opt out of the sale or
+  sharing of your data for advertising in Settings → Privacy options;
 - on iPhone, iOS then asks whether Wanderpin may use the advertising identifier for
   tracking (App Tracking Transparency). If you say no, the identifier is not used.
 
@@ -116,8 +135,8 @@ your own backup.
 
 | Permission | Why |
 | --- | --- |
-| Photo library (`NSPhotoLibraryUsageDescription`; Android `READ_MEDIA_IMAGES`, `READ_MEDIA_VISUAL_USER_SELECTED`, `READ_EXTERNAL_STORAGE` up to Android 12) | Linking your photos to trips. Asked only when you add photos. |
-| `ACCESS_MEDIA_LOCATION` (Android) | Reading the location stored in a photo, to suggest its stop. |
+| Photo library (`NSPhotoLibraryUsageDescription`; Android `READ_MEDIA_IMAGES`, `READ_MEDIA_VISUAL_USER_SELECTED`, `READ_EXTERNAL_STORAGE` up to Android 12) | Linking your photos to trips, and finding trips in your photos. Asked only when you add photos or start "Find trips in photos". |
+| `ACCESS_MEDIA_LOCATION` (Android) | Reading the location stored in a photo, to suggest its stop and to find trips. |
 | Tracking (`NSUserTrackingUsageDescription`, iPhone) | The App Tracking Transparency question for ads. |
 | `INTERNET`, `ACCESS_NETWORK_STATE` | Backup to your cloud, ads, and the store purchase. |
 | `com.google.android.gms.permission.AD_ID`, `ACCESS_ADSERVICES_AD_ID`, `ACCESS_ADSERVICES_ATTRIBUTION`, `ACCESS_ADSERVICES_TOPICS` | Merged in by the Google Mobile Ads SDK: the advertising identifier and Android's Privacy Sandbox. |
