@@ -29,7 +29,8 @@ This policy explains what the app does with data, and what it does not.
   import work on your phone; nothing they read is sent anywhere.
 - The app shows ads from Google AdMob, which uses an advertising identifier. You can
   remove the ads with a one-time purchase.
-- There is no analytics and no crash reporting in Wanderpin.
+- Wanderpin has no analytics and no crash reporting of its own. Google's advertising
+  software collects some diagnostic data of its own; see Advertising below.
 
 ## Your travel log
 
@@ -89,8 +90,8 @@ trips you tick are saved.
 
 ## Advertising
 
-Wanderpin shows a banner and, at most a few times a day, a full-screen video ad, both
-from Google AdMob. Before any ad is requested:
+Wanderpin shows a banner and, at most a few times a day, a full-screen ad, both from
+Google AdMob. Before any ad is requested:
 
 - in the EEA, the UK and Switzerland (and where else the law requires it), Google's
   consent form asks whether you agree to personalised ads; you can change your choice
@@ -98,12 +99,15 @@ from Google AdMob. Before any ad is requested:
 - in US states whose privacy laws give you this right, you can opt out of the sale or
   sharing of your data for advertising in Settings → Privacy options;
 - on iPhone, iOS then asks whether Wanderpin may use the advertising identifier for
-  tracking (App Tracking Transparency). If you say no, the identifier is not used.
+  tracking (App Tracking Transparency), unless you have already declined in the
+  consent form. If you say no, the identifier is not used.
 
 To choose and measure ads, Google may collect your device's advertising identifier,
-IP address, coarse location derived from it, device and app information, and how you
-interact with ads. Wanderpin never sends Google anything from your travel log, your
-photos or your notes. How Google uses this data is described at
+IP address, coarse location derived from it, device and app information, how you
+interact with ads and with the app while ads are shown, and diagnostic data from its
+advertising software (crash logs and performance data). Google uses this for
+advertising, for analytics and measurement of the ads, and to prevent fraud. Wanderpin
+never sends Google anything from your travel log, your photos or your notes. How Google uses this data is described at
 [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 You can reset or delete your advertising identifier, or opt out of personalised ads,
 in your phone's settings.
@@ -119,8 +123,10 @@ phones. Once ads are removed, Wanderpin makes no ad or consent requests at all.
 
 ## Data we do not collect
 
-We do not collect your name, e-mail address, contacts or precise location, and we do
-not run analytics, crash reporting or any server of our own. Wanderpin does not use
+We do not collect your name, e-mail address, contacts or precise location, and we run
+no analytics, no crash reporting and no server of our own. The only diagnostic data
+collected in the app is what Google's advertising software collects for itself, as
+described under Advertising. Wanderpin does not use
 your phone's GPS; places come from the map you tap and from locations stored in your
 photos.
 
