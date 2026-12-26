@@ -9,7 +9,7 @@ description: "How the Wanderpin travel log for iPhone and Android handles your d
 **Bundle ID / package:** `com.togetherontheroadteam.wanderpin`
 **Platforms:** iOS, Android
 **Publisher:** Together On The Road
-**Effective date:** 25 December 2026
+**Effective date:** 26 December 2026
 **Contact:** together.on.the.road.team@gmail.com
 
 Wanderpin is a personal travel log: you mark the countries and cities you have been
@@ -53,7 +53,12 @@ Backup is off until you turn it on.
   Drive. Wanderpin receives the access token from Google on your phone; we never get
   your account name, password or token.
 
-The backup is one compressed file containing your travel log as described above. It
+The backup is one compressed file containing your travel log as described above. For
+the photos you linked it holds each photo's reference, its date and the location
+stored in the photo, which can be precise. The file goes only to your own cloud
+account, never to us. Because it leaves the phone, the Data safety section on Google
+Play lists "precise location" and "other user-generated content" as collected,
+optional, for app functionality: that entry is this backup file and nothing else. It
 is encrypted by Apple or Google with their own keys while it is stored and on the way
 to them; Wanderpin adds no encryption of its own, so it is **not** end-to-end
 encrypted. Anyone who can open your iCloud or Google account, and Apple or Google
@@ -123,8 +128,10 @@ phones. Once ads are removed, Wanderpin makes no ad or consent requests at all.
 
 ## Data we do not collect
 
-We do not collect your name, e-mail address, contacts or precise location, and we run
-no analytics, no crash reporting and no server of our own. The only diagnostic data
+We do not receive your name, e-mail address, contacts or precise location, and we run
+no analytics, no crash reporting and no server of our own. Locations stored in your
+linked photos stay on your phone and, if you turn backup on, in the backup file in
+your own cloud account (see Backup). The only diagnostic data
 collected in the app is what Google's advertising software collects for itself, as
 described under Advertising. Wanderpin does not use
 your phone's GPS; places come from the map you tap and from locations stored in your
