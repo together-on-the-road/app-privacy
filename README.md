@@ -7,6 +7,6 @@ listing and from its ad and analytics consoles.
 | App | Platform | Policy |
 | --- | --- | --- |
 | GlassLine | Android | [glass-line.md](glass-line.md) |
-| Wanderpin | iOS, Android | [wanderpin.md](wanderpin.md) |
+| Pinfarer (formerly Wanderpin; `wanderpin.md` points to it) | iOS, Android | [pinfarer.md](pinfarer.md) |
 
 Contact: together.on.the.road.team@gmail.com

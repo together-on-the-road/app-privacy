@@ -12,6 +12,6 @@ listing and from its ad and analytics consoles.
 | App | Platform | Policy |
 | --- | --- | --- |
 | GlassLine | Android | [GlassLine — Privacy Policy](glass-line.html) |
-| Wanderpin | iOS, Android | [Wanderpin — Privacy Policy](wanderpin.html) |
+| Pinfarer (formerly Wanderpin) | iOS, Android | [Pinfarer — Privacy Policy](pinfarer.html) |
 
 Contact: together.on.the.road.team@gmail.com
