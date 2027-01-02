@@ -9,7 +9,7 @@ description: "How the GlassLine teleprompter app for Android handles your data."
 **Package:** `com.togetherontheroad.telepromter`
 **Platform:** Android
 **Publisher:** Together On The Road
-**Effective date:** 5 December 2026
+**Effective date:** 1 January 2027
 **Contact:** together.on.the.road.team@gmail.com
 
 GlassLine is a teleprompter that scrolls your script by listening to you read it aloud.
@@ -28,9 +28,9 @@ This policy explains what the app does with data, and what it does not.
 - There is an optional accessibility service that keeps voice scrolling working while
   another app is recording video. It is off unless you turn it on yourself, and
   everything else works without it.
-- The app is supported by rewarded video ads — videos you choose to watch. They are not
-  switched on for every installation from the start, and they use an advertising
-  identifier.
+- The app is supported by rewarded video ads — videos you choose to watch — and, from
+  version 1.6.0, by one banner under your list of scripts. Ads are not switched on for
+  every installation from the start, and they use an advertising identifier.
 - We collect usage and crash statistics. They never contain your scripts or your voice,
   and they are not tied to your advertising identifier — but they are not anonymous
   either, and Google may use the usage part for advertising as well as for our
@@ -110,9 +110,11 @@ scrolling** and switch it off. You can do this at any time.
 ## Advertising
 
 GlassLine is free and supported by **rewarded video ads** — full-screen videos you
-choose to watch. There are no banners and no interstitials. From time to time the app
-asks whether you would like to watch one; the video plays only if you choose to watch
-it.
+choose to watch. From time to time the app asks whether you would like to watch one; the
+video plays only if you choose to watch it. From version 1.6.0 the app may also show
+**one banner ad** at the bottom of the screen that lists your scripts. There are no
+banners on the screen you read from, in the floating window or over other apps, and
+there are no interstitials anywhere.
 
 Ads are delivered through the **Appodeal** mediation SDK. In this app it serves ads from
 **Google AdMob**, from Appodeal's own demand — the **BidMachine** ad exchange and the
